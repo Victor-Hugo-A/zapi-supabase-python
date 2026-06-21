@@ -1,0 +1,49 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="HtmlUnknownAttribute" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="myValues">
+        <value>
+          <list size="4">
+            <item index="0" class="java.lang.String" itemvalue="[class.secondary]" />
+            <item index="1" class="java.lang.String" itemvalue="[href]" />
+            <item index="2" class="java.lang.String" itemvalue="[class.highlighted]" />
+            <item index="3" class="java.lang.String" itemvalue="[attr.aria-label]" />
+          </list>
+        </value>
+      </option>
+      <option name="myCustomValuesEnabled" value="true" />
+    </inspection_tool>
+    <inspection_tool class="HtmlUnknownTag" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="myValues">
+        <value>
+          <list size="22">
+            <item index="0" class="java.lang.String" itemvalue="nobr" />
+            <item index="1" class="java.lang.String" itemvalue="noembed" />
+            <item index="2" class="java.lang.String" itemvalue="comment" />
+            <item index="3" class="java.lang.String" itemvalue="noscript" />
+            <item index="4" class="java.lang.String" itemvalue="embed" />
+            <item index="5" class="java.lang.String" itemvalue="script" />
+            <item index="6" class="java.lang.String" itemvalue="app-testimonials" />
+            <item index="7" class="java.lang.String" itemvalue="app-pricing" />
+            <item index="8" class="java.lang.String" itemvalue="app-faq" />
+            <item index="9" class="java.lang.String" itemvalue="app-cta" />
+            <item index="10" class="java.lang.String" itemvalue="app-footer" />
+            <item index="11" class="java.lang.String" itemvalue="app-roadmap" />
+            <item index="12" class="java.lang.String" itemvalue="app-stats" />
+            <item index="13" class="java.lang.String" itemvalue="app-experience" />
+            <item index="14" class="java.lang.String" itemvalue="app-features-grid" />
+            <item index="15" class="java.lang.String" itemvalue="app-brands" />
+            <item index="16" class="java.lang.String" itemvalue="app-hero" />
+            <item index="17" class="java.lang.String" itemvalue="app-navbar" />
+            <item index="18" class="java.lang.String" itemvalue="app-premium-button" />
+            <item index="19" class="java.lang.String" itemvalue="app-feature-card" />
+            <item index="20" class="java.lang.String" itemvalue="app-section-header" />
+            <item index="21" class="java.lang.String" itemvalue="app-metric-card" />
+          </list>
+        </value>
+      </option>
+      <option name="myCustomValuesEnabled" value="true" />
+    </inspection_tool>
+  </profile>
+</component>
